@@ -1,0 +1,30 @@
+# Environnements
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+**/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Logs & runtime
+*.log
+logs/
+
+# Django collectstatic (régénérable)
+fgp/backend/**/static/admin/
+fgp/backend/**/static/rest_framework/
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Sauvegardes locales
+fgp/frontend_corrupted_backup/
